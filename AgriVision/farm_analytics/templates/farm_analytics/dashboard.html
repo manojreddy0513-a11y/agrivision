@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AgriVision Analytics</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f7f4;
+            padding: 30px;
+        }
+        h1 {
+            color: #26733b;
+            text-align: center;
+        }
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+        h2 {
+            color: #26733b;
+        }
+        .number {
+            font-size: 32px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>AgriVision Analytics Dashboard</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Total Farmers</h2>
+            <p class="number">{{ total_farmers }}</p>
+        </div>
+
+        <div class="card">
+            <h2>Total Crops</h2>
+            <p class="number">{{ total_crops }}</p>
+        </div>
+
+        <div class="card">
+            <h2>Disease Reports</h2>
+            <p class="number">{{ total_disease_reports }}</p>
+        </div>
+
+        <div class="card">
+            <h2>Fertilizer Reports</h2>
+            <p class="number">{{ total_fertilizer_reports }}</p>
+        </div>
+
+        <div class="card">
+            <h2>Market Prices</h2>
+            <p class="number">{{ total_market_prices }}</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
